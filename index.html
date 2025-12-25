@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="" class="form">
+        <label for="Name">Product Name</label>
+        <input type="text" id="Name"> <br><br>
+
+        <label for="Price">Product price</label>
+        <input type="text" id="Price"> <br><br>
+
+        <label for="Description">Product Description</label>
+        <input type="text" id="Description"><br><br>
+
+        <label for="Category">Product Category</label>
+        <input type="text" id="Category"><br><br>
+
+
+        <label for="image">Product image</label>
+        <input type="file" id="image">
+<button type="button" class="add-product" onclick="addProduct()">Add Product</button>
+
+<button type="button" class="update-product" onclick="updateProduct()" style="display:none">update product</button>
+
+
+    </form>
+
+    <div class="card-div">
+        <div class="card-item">
+            <img src="hello.jpg" alt="adel shakal">
+            <h3>Product Name :</h3>
+            <h3>Product price :</h3>
+            <h3>Product Description :</h3>
+            <h3>Product Category :</h3>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
